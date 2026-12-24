@@ -5,6 +5,7 @@ Cámara web con 79 simulaciones de película para el iPhone. Adaptación no ofic
 
 | Versión | Carpeta | Novedades |
 |---|---|---|
+| Beta 0.3 | [`beta-0.3`](beta-0.3) | Sin límite de fotos por rollo, visor en vivo opcional |
 | Beta 0.2b | [`beta-0.2b`](beta-0.2b) | El disparador usa el modo fotografía (iOS 18.4 o posterior) |
 | Beta 0.2 | [`beta-0.2`](beta-0.2) | Revelado automático, galería y compartir |
 | Beta 0.1 | [`beta-0.1`](beta-0.1) | Estante, cámara y cuarto oscuro |
