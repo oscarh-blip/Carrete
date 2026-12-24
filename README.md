@@ -1,2 +1,13 @@
 # Carrete
-Web camera app for Iphone to shoot film simulations
+
+Cámara web con 79 simulaciones de película para el iPhone. Adaptación no oficial de
+[M-Film](https://github.com/HNGSeries/mfilm-canon-film-simulation).
+
+| Versión | Carpeta | Novedades |
+|---|---|---|
+| Beta 0.2 | [`beta-0.2`](beta-0.2) | Revelado automático, galería y compartir |
+| Beta 0.1 | [`beta-0.1`](beta-0.1) | Estante, cámara y cuarto oscuro |
+
+Cada versión vive en su carpeta y guarda sus fotos por separado.
+
+Código: GPL-2.0. Tablas de color: CC BY-SA 4.0. Detalle en [`beta-0.2/CREDITOS.md`](beta-0.2/CREDITOS.md).
